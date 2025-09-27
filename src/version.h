@@ -7,12 +7,14 @@
 #define version_H
 
 
-#define RELEASE		"0.96.4"	// update before release	FIXME
-#define CODENAME	"Fenchurch"	// update before release
-#define CHANGE_DATE	"1 Feb"	// update before release	FIXME
-#define CHANGE_YEAR	"2019"		// update before release
-//#define HOME_PAGE	"http://home.pages.de/~mac_bacon/smorbrod/acme/"
-#define HOME_PAGE	"http://sourceforge.net/p/acme-crossass/"	// FIXME
+#define RELEASE			"0.96.4"	// update before release	FIXME
+#define CODENAME		"Fenchurch"	// update before release
+#define CHANGE_DATE		"1 Feb"		// update before release	FIXME
+#define CHANGE_MONTH	"02"		// update before release	FIXME
+#define CHANGE_DAY		"01"		// update before release	FIXME
+#define CHANGE_YEAR		"2019"		// update before release
+//#define HOME_PAGE		"http://home.pages.de/~mac_bacon/smorbrod/acme/"
+#define HOME_PAGE		"http://sourceforge.net/p/acme-crossass/"	// FIXME
 
 
 #endif
