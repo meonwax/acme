@@ -1,6 +1,7 @@
 CFLAGS		= -O3 -Wall -Wstrict-prototypes
 LIBS		= -lm
-CC		= gcc
+CC		?= gcc
+STRIP	?= strip
 RM		= rm
 
 #SRC		=
@@ -14,7 +15,7 @@ all: $(PROGS)
 
 acme: $(OBJS)
 	$(CC) $(CFLAGS) -o acme $(OBJS) $(LIBS)
-	strip acme
+	$(STRIP) acme
 
 
 acme.o: config.h platform.h acme.h alu.h cpu.h dynabuf.h encoding.h flow.h global.h input.h macro.h mnemo.h output.h pseudoopcodes.h section.h symbol.h version.h acme.h acme.c
